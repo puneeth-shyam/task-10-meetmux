@@ -1,0 +1,103 @@
+.table-responsive {
+  overflow-x: auto;
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-md);
+}
+
+.records-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.records-table th, .records-table td {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.records-table th {
+  font-weight: 600;
+  color: var(--text-muted);
+  background: rgba(15, 23, 42, 0.8);
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(8px);
+}
+
+.records-table tr:last-child td {
+  border-bottom: none;
+}
+
+.records-table tbody tr {
+  transition: background-color var(--transition-fast);
+}
+
+.records-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.status-badge {
+  padding: 0.35rem 0.85rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+}
+
+.status-badge::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.status-badge.Active { 
+  background: rgba(16, 185, 129, 0.1); 
+  color: var(--success); 
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+.status-badge.Active::before { background-color: var(--success); }
+
+.status-badge.Completed { 
+  background: rgba(59, 130, 246, 0.1); 
+  color: var(--primary); 
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+.status-badge.Completed::before { background-color: var(--primary); }
+
+.status-badge.Pending { 
+  background: rgba(245, 158, 11, 0.1); 
+  color: var(--warning); 
+  border: 1px solid rgba(245, 158, 11, 0.2);
+}
+.status-badge.Pending::before { background-color: var(--warning); }
+
+.action-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  background: rgba(15, 23, 42, 0.4);
+  border-top: 1px solid var(--border-color);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 4rem;
+  color: var(--text-muted);
+}

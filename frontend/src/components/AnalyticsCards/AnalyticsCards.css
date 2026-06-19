@@ -1,0 +1,61 @@
+.analytics-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--border-focus);
+}
+
+.card-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: var(--radius-md);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.75rem;
+  transition: box-shadow 0.3s ease;
+}
+
+.card:hover .card-icon {
+  box-shadow: var(--shadow-glow);
+}
+
+.icon-blue { background: rgba(59, 130, 246, 0.15); color: var(--primary); }
+.icon-green { background: rgba(16, 185, 129, 0.15); color: var(--success); }
+.icon-yellow { background: rgba(245, 158, 11, 0.15); color: var(--warning); }
+.icon-red { background: rgba(239, 68, 68, 0.15); color: var(--danger); }
+
+.card-info h3 {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+}
+
+.card-info p {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-inverse);
+  margin: 0;
+  line-height: 1.1;
+}

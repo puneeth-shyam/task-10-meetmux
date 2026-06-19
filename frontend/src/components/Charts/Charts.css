@@ -1,0 +1,13 @@
+.chart-container {
+  padding: 1.5rem;
+}
+
+.chart-container h3 {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  text-align: center;
+}

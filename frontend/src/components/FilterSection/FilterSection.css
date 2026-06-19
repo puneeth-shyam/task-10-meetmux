@@ -1,0 +1,23 @@
+.filter-section {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filters-wrapper {
+  display: flex;
+  gap: 1rem;
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .filter-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .filters-wrapper {
+    flex-direction: column;
+  }
+}

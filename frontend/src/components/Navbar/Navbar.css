@@ -1,0 +1,7 @@
+/* Navbar styling moved to index.css for global consistency */
+/* Leaving this file empty to avoid deleting references, or just minimal overrides */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
